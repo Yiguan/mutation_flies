@@ -1,1 +1,2 @@
-readme TO DO
+We sequenced 20 species of Drosophilinae and conducted parent-offspring sequencing to estimate their germline mutation rates and recombination rate. The reportory contains the pipeline and key scripts used for this analysis.
+More details will be updated soon...
